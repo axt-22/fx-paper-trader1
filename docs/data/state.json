@@ -1,9 +1,9 @@
 {
-  "prev_exposure": 1.7463167508443198,
-  "prev_prob_signal": 1,
-  "pending_cost": 0.0,
-  "equity": 1.0926264416699591,
-  "last_decision_date": "2026-12-18",
-  "last_train_week": "2026-W51",
-  "last_train_date": "2026-12-14"
+  "prev_exposure": 0.0,
+  "prev_prob_signal": 0,
+  "pending_cost": 0.0005238950252532959,
+  "equity": 1.0949525485521776,
+  "last_decision_date": "2026-12-21",
+  "last_train_week": "2026-W52",
+  "last_train_date": "2026-12-21"
 }
